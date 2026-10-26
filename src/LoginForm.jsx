@@ -101,7 +101,7 @@ export default function LoginForm() {
             onChange={handleChange}
             value={formData.password}
             data-testid="password"
-            type="text"
+            type="password"
           />
 
           {errors.password && (
