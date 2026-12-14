@@ -1,3 +1,10 @@
+# PROJE HAKKINDA
+
+
+React kullanarak kontrollü giriş alanlarına sahip bir giriş formu geliştirdim. E-posta ve şifre doğrulaması, zorunlu alan kontrolleri ve hata mesajlarını yöneterek formun geçerliliğine göre gönder butonunu etkinleştirdim.
+
+
+
 # Form Validations
 
 Ekipçe geliştirdiğiniz projelerden biri epey popüler oldu.
