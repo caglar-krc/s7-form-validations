@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 
-// bu fonksiyon, parametre olarak aldığı email geçerliyse true, değilse false döner
 function validateEmail(email) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.toLowerCase());
 }
